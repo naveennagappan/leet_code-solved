@@ -42,11 +42,13 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/naveennagappan/leet_code-solved/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/naveennagappan/leet_code-solved/tree/master/0013-roman-to-integer) |
+| [0258-add-digits](https://github.com/naveennagappan/leet_code-solved/tree/master/0258-add-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/naveennagappan/leet_code-solved/tree/master/1903-largest-odd-number-in-string) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/naveennagappan/leet_code-solved/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/naveennagappan/leet_code-solved/tree/master/0258-add-digits) |
 | [1929-concatenation-of-array](https://github.com/naveennagappan/leet_code-solved/tree/master/1929-concatenation-of-array) |
 ## Sorting
 |  |
@@ -158,4 +160,8 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/naveennagappan/leet_code-solved/tree/master/0054-spiral-matrix) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/naveennagappan/leet_code-solved/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
