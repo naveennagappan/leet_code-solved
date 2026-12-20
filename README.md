@@ -44,6 +44,7 @@
 | [0013-roman-to-integer](https://github.com/naveennagappan/leet_code-solved/tree/master/0013-roman-to-integer) |
 | [0258-add-digits](https://github.com/naveennagappan/leet_code-solved/tree/master/0258-add-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/naveennagappan/leet_code-solved/tree/master/1903-largest-odd-number-in-string) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/naveennagappan/leet_code-solved/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Simulation
 |  |
 | ------- |
