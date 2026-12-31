@@ -150,6 +150,7 @@
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/naveennagappan/leet_code-solved/tree/master/0175-combine-two-tables) |
+| [1757-recyclable-and-low-fat-products](https://github.com/naveennagappan/leet_code-solved/tree/master/1757-recyclable-and-low-fat-products) |
 ## String Matching
 |  |
 | ------- |
